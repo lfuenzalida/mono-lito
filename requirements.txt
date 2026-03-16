@@ -1,0 +1,5 @@
+polars
+pydantic
+pyarrow
+fastapi
+uvicorn
